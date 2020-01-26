@@ -26,8 +26,8 @@
 *   **Maintain Settings**
     - Open myfavorites > Settings
     - Change language and Look and Feel as required
-    - Export favorites
-    - Import favorites
+    - Export favorites as JSON
+    - Import favorites from JSON
     - Close window to apply changes
 
 *   **Help**
