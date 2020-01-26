@@ -7,12 +7,6 @@
     - Folders
     - Executable files are not supported
 
-*   **Position the favorites display**
-    - When you start myFavorites the first time, favorites are being displayed at the center of the screen
-    - Click into the the display and drag it to the desired location
-    - Open settings and unselect 'Adjust display position of favorites'
-    - To change the location again, select 'Adjust display position of favorites' and proceed as before
-
 *   **Manage Favorites**
     - Open myfavorites > Configure Favorites
     - Follow instructions
