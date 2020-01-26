@@ -1,6 +1,6 @@
 ### Manual
 
-*   **Supported files types**
+*   **Supported file types**
     - All 'ordinary' files
     - Desktop files that hold a hyperlink
     - Links from a web browser. Drag & drop a link from the input field of the browser into myfavorites
