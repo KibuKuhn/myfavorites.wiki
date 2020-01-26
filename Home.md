@@ -12,7 +12,7 @@
     - Follow instructions
     - Use Ctrl Up and Ctrl Down respectively to move a favorite
     - Use Del Key to remove a favorite
-    - Use Ctrl A to add an alias to the item. If present, it is displayed instead of the item's path
+    - Use Ctrl A to add an alias to the item. If present, the alias displayed instead of the item's path
     - Use Ctrl B to create a box. Assort your favorites with boxes
     - Use Ctrl X, Ctrl C, Ctrl V to move and to copy favorites
     - Close window to apply changes
